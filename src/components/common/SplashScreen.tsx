@@ -21,13 +21,12 @@ export const SplashScreen: React.FC = () => {
         fading ? 'opacity-0 pointer-events-none' : 'opacity-100'
       }`}
     >
-      <div className="w-16 h-16 rounded-2xl bg-[#d9232e] flex items-center justify-center font-display font-extrabold text-white text-3xl tracking-tighter shadow-lg mb-4">
-        KP
-      </div>
-      <h1 className="font-display font-extrabold text-2xl tracking-wider text-zinc-900 uppercase">
-        KIRBAN PERFORMANCE
-      </h1>
-      <p className="text-[10px] font-bold tracking-[0.22em] text-[#d9232e] uppercase mt-1.5">
+      <img
+        src="/kirban-logo.png"
+        alt="Kirban Performance Products"
+        className="w-56 h-auto object-contain mb-4"
+      />
+      <p className="text-[10px] font-bold tracking-[0.22em] text-[#d9232e] uppercase mt-1">
         Performance • Heritage • Authenticity
       </p>
       <div className="w-24 h-1 bg-zinc-200 rounded-full overflow-hidden mt-6">

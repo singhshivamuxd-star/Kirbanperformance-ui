@@ -16,18 +16,12 @@ export const TopHeader: React.FC = () => {
     <>
       <header className="sticky top-0 z-20 bg-white/95 backdrop-blur-md border-b border-zinc-200 shrink-0 safe-top">
         <div className="flex items-center justify-between gap-2 px-3 py-2.5">
-          <Link to="/" className="flex items-center gap-1.5 shrink-0">
-            <div className="w-7 h-7 rounded bg-[#d9232e] flex items-center justify-center font-display font-extrabold text-white text-sm tracking-tighter shadow-sm">
-              KP
-            </div>
-            <div className="leading-none">
-              <span className="font-display font-extrabold text-xs tracking-wide text-zinc-900 block">
-                KIRBAN
-              </span>
-              <span className="text-[8px] font-semibold tracking-[0.18em] text-zinc-500 block">
-                PERFORMANCE
-              </span>
-            </div>
+          <Link to="/" className="flex items-center shrink-0">
+            <img
+              src="/kirban-logo.png"
+              alt="Kirban Performance Products"
+              className="h-7 w-auto object-contain"
+            />
           </Link>
 
           <form onSubmit={handleSearch} className="flex-1 relative">
