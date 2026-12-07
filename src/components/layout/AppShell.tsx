@@ -1,11 +1,10 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 import { DevicePreview } from '../device/DevicePreview';
 import { PhoneFrame } from '../device/PhoneFrame';
 import { PhoneScreen } from '../device/PhoneScreen';
 import { TopHeader } from '../navigation/TopHeader';
 import { BottomNav } from '../navigation/BottomNav';
-import { SideDrawer } from '../navigation/SideDrawer';
 import { ToastBanner } from '../common/ToastBanner';
 import { SplashScreen } from '../common/SplashScreen';
 
@@ -14,11 +13,9 @@ interface AppShellProps {
 }
 
 export const AppShell: React.FC<AppShellProps> = ({ children }) => {
-  const [drawerOpen, setDrawerOpen] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
   const { pathname, search } = useLocation();
 
-  // Scroll inner phone screen to top on route change
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: 0 });
   }, [pathname, search]);
@@ -27,7 +24,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
     <DevicePreview>
       <PhoneFrame>
         <PhoneScreen>
-          <TopHeader onOpenMenu={() => setDrawerOpen(true)} />
+          <TopHeader />
 
           <main
             ref={scrollRef}
@@ -37,7 +34,6 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
           </main>
 
           <BottomNav />
-          <SideDrawer open={drawerOpen} onClose={() => setDrawerOpen(false)} />
           <ToastBanner />
           <SplashScreen />
         </PhoneScreen>

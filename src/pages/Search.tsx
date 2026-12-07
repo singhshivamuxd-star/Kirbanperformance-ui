@@ -68,7 +68,7 @@ export const Search: React.FC = () => {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search product, part # (KP-...), or vehicle..."
-          className="w-full bg-white shadow-xs border border-zinc-300 rounded-xl pl-10 pr-9 py-2.5 text-sm text-zinc-900 placeholder-zinc-500 focus:outline-none focus:border-[#d9232e]"
+          className="w-full bg-white shadow-xs border border-zinc-300 rounded-xl pl-10 pr-9 py-2.5 text-sm text-zinc-900 placeholder-zinc-500 focus:outline-none focus:border-[#d9232e] focus:ring-2 focus:ring-[#d9232e]/20 focus:scale-[1.01] transition-all duration-200"
         />
         {query && (
           <button

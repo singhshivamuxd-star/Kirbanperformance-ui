@@ -69,3 +69,29 @@
   white-space: nowrap;
   animation: marquee 14s linear infinite;
 }
+
+@keyframes pop-bounce {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.28); }
+  75% { transform: scale(0.92); }
+  100% { transform: scale(1); }
+}
+
+.animate-pop {
+  animation: pop-bounce 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fade-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-slide-up 0.22s ease-out;
+}

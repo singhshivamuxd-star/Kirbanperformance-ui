@@ -33,7 +33,10 @@ export const BottomNav: React.FC = () => {
                 <div className="relative">
                   <Icon className="w-5 h-5" strokeWidth={isActive ? 2.4 : 1.8} />
                   {showBadge && itemCount > 0 && (
-                    <span className="absolute -top-1.5 -right-2 min-w-[16px] h-4 px-1 rounded-full bg-[#d9232e] text-white text-[9px] font-bold flex items-center justify-center">
+                    <span
+                      key={itemCount}
+                      className="absolute -top-1.5 -right-2 min-w-[16px] h-4 px-1 rounded-full bg-[#d9232e] text-white text-[9px] font-bold flex items-center justify-center animate-pop"
+                    >
                       {itemCount}
                     </span>
                   )}
