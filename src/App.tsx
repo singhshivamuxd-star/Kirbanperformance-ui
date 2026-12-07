@@ -18,6 +18,7 @@ import { InnerCircle } from './pages/InnerCircle';
 import { ArticleDetails } from './pages/ArticleDetails';
 import { CustomerSupport } from './pages/CustomerSupport';
 import { About } from './pages/About';
+import { Profile } from './pages/Profile';
 
 export function App() {
   return (
@@ -42,6 +43,7 @@ export function App() {
                 <Route path="/inner-circle/:slug" element={<ArticleDetails />} />
                 <Route path="/support" element={<CustomerSupport />} />
                 <Route path="/about" element={<About />} />
+                <Route path="/profile" element={<Profile />} />
                 <Route path="*" element={<Navigate to="/" replace />} />
               </Routes>
             </AppShell>
