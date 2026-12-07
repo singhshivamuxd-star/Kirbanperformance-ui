@@ -37,9 +37,8 @@ export const Home: React.FC = () => {
             key={src}
             src={src}
             alt="Classic American Muscle Car"
-            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ${
-              idx === heroIdx ? 'opacity-100' : 'opacity-0'
-            }`}
+            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ${idx === heroIdx ? 'opacity-100' : 'opacity-0'
+              }`}
           />
         ))}
         <div className="absolute inset-0 bg-gradient-to-t from-white via-white/75 to-white/20" />
@@ -273,21 +272,6 @@ export const Home: React.FC = () => {
           ))}
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="px-3 pt-4 border-t border-zinc-200 text-center space-y-2">
-        <p className="font-display font-bold text-sm tracking-wider text-zinc-900">
-          KIRBAN PERFORMANCE
-        </p>
-        <p className="text-[10px] text-zinc-500 leading-relaxed">
-          Frontend-only mobile e-commerce prototype. Sample prices, availability, and vehicle fitment are illustrative mock data.
-        </p>
-        <div className="flex justify-center gap-4 text-[11px] text-zinc-500 pt-1">
-          <Link to="/support" className="hover:text-zinc-900">Support</Link>
-          <Link to="/about" className="hover:text-zinc-900">About</Link>
-          <Link to="/gallery" className="hover:text-zinc-900">Gallery</Link>
-        </div>
-      </footer>
     </div>
   );
 };
